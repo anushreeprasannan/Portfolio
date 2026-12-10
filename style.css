@@ -1,0 +1,226 @@
+@font-face{
+    font-family: MatchaBoom;
+    src: url('fonts/match_boom/Matcha%20Boom.ttf');
+}
+@font-face{
+    font-family: QuickSand;
+    src: url('fonts/quicksand/Quicksand_Bold.otf');
+    font-weight : 700;
+}
+@font-face{
+    font-family: QuickSand;
+    src: url('fonts/quicksand/Quicksand_Bold_Oblique.otf');
+    font-weight: 700;
+    font-style: italic;
+}
+@font-face{
+    font-family: QuickSand;
+    src : url('fonts/quicksand/Quicksand_Book.otf');
+    font-weight: 400;
+}
+:root{
+    --burgundy: #6C0820;
+    --pink: #F2AEBC;
+    --cream: #F2DCDB;
+    --blue: #5A86CB;
+    --navy: #3D5D91;
+}
+*{
+    margin: 0;
+    padding:0;
+    box-sizing:border-box;
+}
+body {
+    background-color: var(--cream);
+    font-family: 'Quicksand', sans-serif;
+    color: var(--burgundy);
+    padding: 30px;
+}
+.container{
+    display:grid;
+    grid-template-columns:1.2fr 0.7fr 1fr;
+    grid-template-areas:
+            "about experince experince"
+            "education skills projects";
+    gap:20px;
+    max-width:1400px;
+    margin:auto;
+    align-items:stretch;
+}
+#about{
+    grid-area:about;
+    background-color: var(--burgundy);
+    color:#F2DCDB;
+}
+#education{
+    grid-area:education;
+    background-color: var(--pink);
+    color: var(--burgundy);
+}
+#experince{
+    grid-area:experince;
+    background-color: var(--navy);
+    color:var(--cream);
+}
+#skills{
+    grid-area:skills;
+    background-color: var(--blue);
+    color: white;
+}
+#projects{
+    grid-area:projects;
+    background-color: var(--pink);
+    color:var(--burgundy);
+}
+section{
+    padding: 25px;
+    border-radius: 18px;
+    min-width:0;
+    overflow:hidden;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #6C0820;
+}
+section>h2{
+    font-family:"MatchaBoom",sans-serif;
+    font-size:40px;
+    font-weight:400;
+    margin-bottom:20px;
+}
+section h3 {
+    font-family:'Quicksand', sans-serif;
+    font-weight:700;
+    font-size:20px;
+    margin-bottom:5px;
+}
+
+section p {
+    font-family:'Quicksand', sans-serif;
+    font-size:13px;
+    line-height:1.5;
+}
+#about h3{
+    font-size:30px;
+    margin-bottom:8px;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.profile {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--pink);
+    margin-bottom: 15px;
+    flex-shrink:0;
+}
+
+.quote{
+    font-size:20px;
+    font-style: italic;
+    font-family: "Quicksand";
+    margin-bottom:8px;
+    line-height: 1.5;
+}
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 12px;
+}
+
+.social-links a {
+    color: var(--blue);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 17px;
+}
+
+.social-links a:hover {
+    color: var(--pink);
+}
+#about p{
+    font-size:17px;
+    margin-bottom:8px;
+}
+.college-item{
+    margin-bottom:22px;
+    padding-left:15px;
+    border-left:3px solid var(--cream);
+}
+.bs-item{
+    margin-bottom:22px;
+    padding-left:15px;
+    border-left:3px solid var(--cream);
+}
+.high-item{
+    margin-bottom:22px;
+    padding-left:15px;
+    border-left:3px solid var(--cream);
+}
+#education h3{
+    font-size:25px;
+    margin-bottom:8px;
+}
+#education p{
+    font-size:20px;
+    margin-bottom:10px;
+}
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px 20px;
+    padding: 15px 5px;
+}
+
+.experience-item img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 10px;
+    border-radius:50%
+}
+ .experience-item h3{
+    font-size:20px;
+    margin-bottom: 8px;
+ }
+.experience-item p{
+    font-size:15px;
+}
+.skills-item{
+    padding:15px;
+}
+#skills h3{
+    font-size:20px;
+    margin-top:10px;
+    margin-bottom: 15px;
+}
+#skills li{
+    margin-bottom:10px;
+}
+.project-list{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+.project-card {
+    background-color: var(--cream);
+    border-radius: 12px;
+    padding: 15px;
+    min-height: 90px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.project-card p{
+    font-size:15px;
+}
+.project-card h3{
+    font-size:20px;
+}
